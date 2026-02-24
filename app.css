@@ -3110,3 +3110,162 @@ header{
     width: 100px;
   }
 }
+
+
+.footer-brand {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.footer-brand img {
+  width: 200px;
+  height: auto;
+}
+
+.footer-tagline {
+  color: #cfdede;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+
+/* ============================= */
+/* MOBILE FOOTER RESPONSIVE */
+/* ============================= */
+
+@media (max-width: 992px) {
+
+  .footer-columns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+
+  .footer-col {
+    flex: 1 1 45%;
+  }
+}
+
+@media (max-width: 768px) {
+
+  /* Stack Everything */
+  .footer-columns {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-col {
+    width: 100%;
+  }
+
+  /* Logo Responsive */
+  .footer-brand {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+
+  .footer-brand img {
+    width: 150px;
+  }
+
+  /* App Buttons Center */
+  .app-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .app-buttons img {
+    width: 140px;
+    margin-bottom: 10px;
+  }
+
+  /* Social Icons Center */
+  .social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+  }
+
+  .social-icons a svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  /* Footer Bottom */
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .footer-brand img {
+    width: 130px;
+  }
+
+  .footer-col h4 {
+    font-size: 16px;
+  }
+
+  .footer-links li a {
+    font-size: 14px;
+  }
+
+}
+
+
+
+/* Make parent relative */
+.dropdown-parent {
+  position: relative;
+}
+
+/* Dropdown menu */
+.dropdown {
+  position: absolute;
+  top: 100%;          /* Stick directly below parent */
+  left: 0;
+  background: #fff;
+  min-width: 180px;
+  border-radius: 8px;
+  padding: 8px 0;
+
+  /* Smooth animation */
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+
+  z-index: 999;
+}
+
+/* Remove gap (IMPORTANT) */
+.dropdown-parent:hover .dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* Remove bullet */
+.dropdown li {
+  list-style: none;
+}
+
+/* Dropdown links */
+.dropdown li a {
+  display: block;
+  padding: 10px 16px;
+  color: #333;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+/* Hover effect */
+.dropdown li a:hover {
+  background: #a6ff00;
+  color: #000;
+}

@@ -76,7 +76,7 @@ z-index:1000;
 
 /* LOGO */
 .logo{
-font-size:28px;
+font-size:50px;
 font-weight:700;
 white-space:nowrap;
 }
@@ -5291,5 +5291,22 @@ body{margin:0;font-family:Inter,Arial;background:#fff;color:#0b1f3a}
     flex-direction: column;
     text-align: center;
     gap: 10px;
+  }
+}
+
+
+.logo img {
+  width: 180px;   /* Increase size here */
+  height: auto;
+}
+
+.footer-logo img {
+  width: 180px;   /* Adjust size here */
+  height: auto;
+}
+
+@media (max-width: 768px) {
+  .footer-logo img {
+    width: 140px;
   }
 }
