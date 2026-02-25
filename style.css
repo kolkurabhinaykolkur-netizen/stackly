@@ -5310,3 +5310,29 @@ body{margin:0;font-family:Inter,Arial;background:#fff;color:#0b1f3a}
     width: 140px;
   }
 }
+
+
+.password-field {
+  position: relative;
+  width: 100%;
+}
+
+.password-field input {
+  width: 100%;
+  padding: 12px 45px 12px 12px;
+  border-radius: 8px;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #555;
+  transition: 0.3s;
+}
+
+.toggle-password:hover {
+  color: #000;
+}

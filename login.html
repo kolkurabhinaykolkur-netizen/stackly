@@ -240,9 +240,19 @@ function goTo404(){
 
 <label>Username or email</label>
 <input type="text" placeholder="Username or email" required>
-
+<!-- LOGIN PASSWORD -->
 <label>Password</label>
-<input type="password" placeholder="Password" minlength="6" required>
+<div class="password-field">
+  <input type="password" id="loginPassword" placeholder="Password" minlength="6" required>
+  <span class="toggle-password" onclick="togglePassword('loginPassword', this)">
+    <svg viewBox="0 0 24 24" width="20" height="20">
+      <path fill="currentColor"
+        d="M12 4.5C7 4.5 2.7 7.6 1 12c1.7 4.4 6 7.5 11 7.5s9.3-3.1 11-7.5c-1.7-4.4-6-7.5-11-7.5zm0 12.5c-2.8 0-5-2.2-5-5s2.2-5 
+        5-5 5 2.2 5 5-2.2 5-5 5zm0-8c-1.7 0-3 1.3-3 
+        3s1.3 3 3 3 3-1.3 3-3-1.3-3-3-3z"/>
+    </svg>
+  </span>
+</div>
 
 <div class="form-row">
 <label class="remember">
@@ -269,9 +279,19 @@ function goTo404(){
 <label>Email</label>
 <input type="email" placeholder="Email" required>
 
+<!-- REGISTER PASSWORD -->
 <label>Password</label>
-<input type="password" placeholder="Password" minlength="8" required>
-
+<div class="password-field">
+  <input type="password" id="registerPassword" placeholder="Password" minlength="8" required>
+  <span class="toggle-password" onclick="togglePassword('registerPassword', this)">
+    <svg viewBox="0 0 24 24" width="20" height="20">
+      <path fill="currentColor"
+        d="M12 4.5C7 4.5 2.7 7.6 1 12c1.7 4.4 6 7.5 11 7.5s9.3-3.1 11-7.5c-1.7-4.4-6-7.5-11-7.5zm0 12.5c-2.8 0-5-2.2-5-5s2.2-5 
+        5-5 5 2.2 5 5-2.2 5-5 5zm0-8c-1.7 0-3 1.3-3 
+        3s1.3 3 3 3 3-1.3 3-3-1.3-3-3-3z"/>
+    </svg>
+  </span>
+</div>
 <p class="hint">
 The password should be at least eight characters long.
 Use upper and lower case letters, numbers and symbols.
@@ -284,6 +304,24 @@ Use upper and lower case letters, numbers and symbols.
 
 </div>
 </section>
+
+<script>
+
+
+
+function togglePassword(inputId, icon) {
+  const input = document.getElementById(inputId);
+
+  if (input.type === "password") {
+    input.type = "text";
+    icon.style.color = "#341167";
+  } else {
+    input.type = "password";
+    icon.style.color = "#555";
+  }
+}
+</script>
+
 
 
 
